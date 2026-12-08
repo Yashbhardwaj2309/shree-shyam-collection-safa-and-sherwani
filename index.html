@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Shree Lakhdatar Collection — Safa & Sherwani | Royal Menswear & Textiles, Jaipur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-obsidian: #080a0f;
+      --bg-navy: #0e1424;
+      --bg-card: #131b30;
+      --bg-ivory: #f8f4ec;
+      --gold: #d4af37;
+      --gold-light: #f1d87e;
+      --gold-dim: rgba(212, 175, 55, 0.22);
+      --crimson: #7c1625;
+      --text-light: #f5f2ea;
+      --text-muted: #b6b1a3;
+      --text-dark: #161822;
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --radius: 14px;
+      --bottom-bar-h: 64px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-obsidian);
+      color: var(--text-light);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: calc(var(--bottom-bar-h) + env(safe-area-inset-bottom, 12px));
+    }
+
+    @media (min-width: 900px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Cinzel Decorative', Georgia, serif;
+    }
+
+    .editorial-serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    input, select, textarea {
+      font-size: 16px;
+      font-family: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* Top Announcement Strip */
+    .top-strip {
+      background: linear-gradient(90deg, #4b0d17, #7c1625, #4b0d17);
+      color: var(--gold-light);
+      text-align: center;
+      padding: 8px 14px;
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+
+    /* Header / Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8, 10, 15, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--gold-dim);
+    }
+
+    .nav-wrap {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 0.82rem;
+      color: var(--gold-light);
+      line-height: 1.2;
+    }
+
+    @media (min-width: 520px) {
+      .brand-text strong {
+        font-size: 0.96rem;
+      }
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.9rem;
+    }
+
+    .desktop-nav a {
+      color: var(--text-light);
+      padding: 8px 4px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--gold-light);
+      border-bottom-color: var(--gold);
+    }
+
+    @media (min-width: 900px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid var(--gold-dim);
+      background: var(--bg-card);
+      color: var(--gold-light);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      position: relative;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--gold);
+      background: rgba(212, 175, 55, 0.12);
+    }
+
+    .badge-count {
+      background: var(--crimson);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      min-width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 5px;
+    }
+
+    .menu-toggle {
+      min-width: 44px;
+      min-height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--gold-dim);
+      background: var(--bg-card);
+      color: var(--gold-light);
+      font-size: 1.25rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (min-width: 900px) {
+      .menu-toggle {
+        display: none;
+      }
+    }
+
+    /* Slide Drawer for Mobile */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      z-index: 200;
+      display: none;
+    }
+
+    .drawer-backdrop.open {
+      display: block;
+    }
+
+    .mobile-drawer {
+      position: fixed;
+      top: 0;
+      right: -320px;
+      width: 300px;
+      max-width: 85vw;
+      height: 100%;
+      background: var(--bg-navy);
+      border-left: 1px solid var(--gold-dim);
+      z-index: 210;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: right 0.25s ease;
+    }
+
+    .mobile-drawer.open {
+      right: 0;
+    }
+
+    .drawer-link {
+      min-height: 46px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--text-light);
+      font-weight: 500;
+    }
+
+    .drawer-link:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 44px 16px 52px;
+      background:
+        radial-gradient(circle at 80% 15%, rgba(212, 175, 55, 0.16), transparent 45%),
+        radial-gradient(circle at 15% 85%, rgba(124, 22, 37, 0.28), transparent 50%),
+        linear-gradient(160deg, #080a0f 0%, #10182b 60%, #090c14 100%);
+      border-bottom: 1px solid var(--gold-dim);
+    }
+
+    .hero-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding: 68px 24px;
+      }
+      .hero-inner {
+        grid-template-columns: 1.35fr 0.85fr;
+        gap: 40px;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: 1.65rem;
+      line-height: 1.28;
+      color: #fff;
+      margin-bottom: 14px;
+    }
+
+    @media (min-width: 600px) {
+      .hero h1 {
+        font-size: 2.35rem;
+      }
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 620px;
+      margin-bottom: 22px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-gold {
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: 10px;
+      border: none;
+      background: linear-gradient(135deg, var(--gold), #b78d1c);
+      color: #090b10;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .btn-outline {
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: 10px;
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--gold-light);
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+    }
+
+    @media (min-width: 520px) {
+      .btn-gold, .btn-outline {
+        width: auto;
+      }
+    }
+
+    .hero-crest-card {
+      background: linear-gradient(145deg, rgba(19, 27, 48, 0.95), rgba(11, 16, 30, 0.98));
+      border: 1px solid var(--gold-dim);
+      border-radius: 18px;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-crest-card .tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--gold-light);
+      margin-top: 10px;
+    }
+
+    .hero-crest-card .sub-meta {
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 12px;
+    }
+
+    /* Section Containers */
+    section {
+      padding: 46px 16px;
+      max-width: 1260px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 900px) {
+      section {
+        padding: 64px 24px;
+      }
+    }
+
+    .section-head {
+      margin-bottom: 24px;
+    }
+
+    .section-head h2 {
+      font-size: 1.4rem;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+
+    @media (min-width: 600px) {
+      .section-head h2 {
+        font-size: 1.85rem;
+      }
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Filter & Search Controls */
+    .catalog-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .search-box {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--gold-dim);
+      background: var(--bg-card);
+      color: var(--text-light);
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      scrollbar-width: thin;
+    }
+
+    .filter-btn {
+      min-height: 42px;
+      padding: 0 16px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-dim);
+      background: var(--bg-card);
+      color: var(--text-light);
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(135deg, var(--gold), #b78d1c);
+      color: #090b10;
+      border-color: var(--gold);
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 560px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(212, 175, 55, 0.18);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-thumb {
+      height: 180px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .cat-tag {
+      align-self: flex-start;
+      background: rgba(0, 0, 0, 0.55);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .fabric-motif {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .product-body {
+      padding: 16px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .product-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .product-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .product-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .price {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .unit-note {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .option-select {
+      width: 100%;
+      min-height: 42px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: var(--bg-obsidian);
+      color: var(--text-light);
+      margin-top: 8px;
+    }
+
+    .add-cart-btn {
+      width: 100%;
+      min-height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--gold);
+      background: rgba(212, 175, 55, 0.14);
+      color: var(--gold-light);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .add-cart-btn:hover {
+      background: linear-gradient(135deg, var(--gold), #b78d1c);
+      color: #090b10;
+    }
+
+    /* Live Order & Packing Tracker Section */
+    .tracker-box {
+      background: linear-gradient(145deg, #101729, #182138);
+      border: 1px solid var(--gold-dim);
+      border-radius: 18px;
+      padding: 20px 16px;
+    }
+
+    @media (min-width: 700px) {
+      .tracker-box {
+        padding: 28px;
+      }
+    }
+
+    .tracker-form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 600px) {
+      .tracker-form {
+        flex-direction: row;
+      }
+    }
+
+    .tracker-input {
+      flex: 1;
+      min-height: 46px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--gold-dim);
+      background: var(--bg-obsidian);
+      color: #fff;
+    }
+
+    .sample-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      align-items: center;
+    }
+
+    .sample-chip {
+      min-height: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-dim);
+      background: rgba(212, 175, 55, 0.1);
+      color: var(--gold-light);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .order-summary-banner {
+      background: rgba(8, 10, 15, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .status-badge {
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(245, 158, 11, 0.18);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.4);
+    }
+
+    .steps-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .steps-list {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .step-item {
+      background: rgba(8, 10, 15, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .step-item.done {
+      border-color: rgba(34, 197, 94, 0.45);
+    }
+
+    .step-item.active {
+      border-color: var(--gold);
+      background: rgba(212, 175, 55, 0.12);
+    }
+
+    .step-num {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .step-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .step-time {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .packing-checklist {
+      background: rgba(8, 10, 15, 0.75);
+      border: 1px solid var(--gold-dim);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .packing-checklist h4 {
+      color: var(--gold-light);
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .check-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+
+    @media (min-width: 640px) {
+      .check-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Cart & All-India Checkout Section */
+    .checkout-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    @media (min-width: 900px) {
+      .checkout-layout {
+        grid-template-columns: 1fr 1.1fr;
+      }
+    }
+
+    .panel-card {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 16px;
+      padding: 20px 16px;
+    }
+
+    @media (min-width: 640px) {
+      .panel-card {
+        padding: 24px;
+      }
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .qty-btn {
+      min-width: 34px;
+      min-height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--gold-dim);
+      background: var(--bg-obsidian);
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 600px) {
+      .form-grid.two-col {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    .field-group input,
+    .field-group select,
+    .field-group textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: var(--bg-obsidian);
+      color: #fff;
+    }
+
+    /* Leadership & Jaipur Store Section */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .leader-card {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .leader-role {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .leader-name {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 1.15rem;
+      color: #fff;
+      margin: 4px 0 6px;
+    }
+
+    footer {
+      background: #05070c;
+      border-top: 1px solid var(--gold-dim);
+      padding: 36px 16px 28px;
+      margin-top: 24px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    /* Mobile Bottom Navigation Bar */
+    .mobile-bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: calc(var(--bottom-bar-h) + env(safe-area-inset-bottom, 0px));
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      background: rgba(9, 12, 20, 0.96);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid var(--gold-dim);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      z-index: 150;
+    }
+
+    @media (min-width: 900px) {
+      .mobile-bottom-bar {
+        display: none;
+      }
+    }
+
+    .mob-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      color: var(--text-muted);
+      font-size: 0.68rem;
+      font-weight: 600;
+      position: relative;
+      min-height: 48px;
+    }
+
+    .mob-tab span.ico {
+      font-size: 1.05rem;
+      line-height: 1;
+    }
+
+    .mob-tab.active, .mob-tab:hover {
+      color: var(--gold-light);
+    }
+
+    .mob-badge {
+      position: absolute;
+      top: 5px;
+      right: 18%;
+      background: var(--crimson);
+      color: #fff;
+      font-size: 0.65rem;
+      font-weight: 700;
+      min-width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: calc(var(--bottom-bar-h) + 16px);
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--bg-navy);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s, transform 0.25s;
+      z-index: 300;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 900px) {
+      .toast {
+        bottom: 24px;
+      }
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Reusable Royal Rajputana Safa & SLC Logo SVG Definition -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="slc-royal-crest">
+        <circle cx="50" cy="50" r="46" fill="#0d1322" stroke="#d4af37" stroke-width="2.5" />
+        <circle cx="50" cy="50" r="41" fill="none" stroke="#7c1625" stroke-width="1.5" stroke-dasharray="3 2" />
+        <!-- Kalgi Plume -->
+        <path d="M50 14 C44 22, 45 30, 50 35 C55 30, 56 22, 50 14 Z" fill="#f1d87e" />
+        <path d="M43 19 C38 25, 40 32, 46 35" fill="none" stroke="#d4af37" stroke-width="1.6" />
+        <path d="M57 19 C62 25, 60 32, 54 35" fill="none" stroke="#d4af37" stroke-width="1.6" />
+        <!-- Royal Safa Turban -->
+        <path d="M24 47 C24 33, 76 33, 76 47 C79 53, 74 58, 50 58 C26 58, 21 53, 24 47 Z" fill="#7c1625" stroke="#d4af37" stroke-width="1.8" />
+        <path d="M29 44 C40 39, 60 39, 71 44" fill="none" stroke="#f1d87e" stroke-width="1.5" />
+        <path d="M31 50 C42 46, 58 46, 69 50" fill="none" stroke="#d4af37" stroke-width="1.3" />
+        <!-- Monogram SLC -->
+        <text x="50" y="75" text-anchor="middle" fill="#f1d87e" font-family="Cinzel Decorative, serif" font-size="14" font-weight="700" letter-spacing="1.5">SLC</text>
+      </g>
+    </defs>
+  </svg>
+
+  <div class="top-strip">
+    All-India Insured Dispatch • Live Order Packing Tracker • Jaipur Showroom: Surya Nagar, Jhotwara
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#top" class="brand-logo">
+        <svg width="44" height="44" viewBox="0 0 100 100">
+          <use href="#slc-royal-crest" />
+        </svg>
+        <div class="brand-text">
+          <strong>Shree Lakhdatar Collection</strong>
+          <span>Safa & Sherwani • Jaipur</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#collection">Collection</a>
+        <a href="#live-packing">Live Packing</a>
+        <a href="#order-checkout">Order & Checkout</a>
+        <a href="#about-store">Store & Founders</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#order-checkout" class="icon-btn" aria-label="View Cart">
+          <span>Bag</span>
+          <span class="badge-count" id="header-cart-count">0</span>
+        </a>
+        <button class="menu-toggle" id="open-drawer-btn" aria-label="Open Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+      <strong class="brand-font" style="color:var(--gold-light);font-size:0.95rem;">SLC Menu</strong>
+      <button id="close-drawer-btn" style="min-width:40px;min-height:40px;background:transparent;border:1px solid var(--gold-dim);color:#fff;border-radius:8px;font-size:1.1rem;">✕</button>
+    </div>
+    <a href="#collection" class="drawer-link close-on-nav"><span>Textile & Groom Collection</span><span>→</span></a>
+    <a href="#live-packing" class="drawer-link close-on-nav"><span>Live Order Packing Status</span><span>→</span></a>
+    <a href="#order-checkout" class="drawer-link close-on-nav"><span>All-India Order Bag</span><span>→</span></a>
+    <a href="#about-store" class="drawer-link close-on-nav"><span>Owner, Co-Founder & Address</span><span>→</span></a>
+    <a href="https://wa.me/919509835063" target="_blank" rel="noopener" class="btn-gold" style="margin-top:auto;">WhatsApp +91 9509835063</a>
+  </aside>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Royal Jaipur Heritage • All-India Delivery</div>
+        <h1>Shree Lakhdatar Collection — <span>Safa & Sherwani</span></h1>
+        <p>
+          Exquisite bridal & groom Sherwanis, hand-tied Safas & Pagdis, Indo-Western couture, tailored Suit & Blazer Jackets, plus premium Suiting & Shirting fabrics — crafted for celebrations across India.
+        </p>
+        <div class="cta-row">
+          <a href="#collection" class="btn-gold">Explore Collection</a>
+          <a href="#live-packing" class="btn-outline">Track Live Packing</a>
+        </div>
+      </div>
+
+      <div class="hero-crest-card">
+        <svg width="132" height="132" viewBox="0 0 100 100" style="margin:0 auto;display:block;">
+          <use href="#slc-royal-crest" />
+        </svg>
+        <div class="tagline">"Crafted in Jaipur, Celebrated Across India"</div>
+        <div class="sub-meta">
+          Owner: <strong>Amar Sharma</strong> • Co-Founder: <strong>Yash Bhardwaj</strong><br />
+          8, Surya Nagar, Nadi Ka Phatak, Jhotwara, Jaipur
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section id="collection">
+    <div class="section-head">
+      <h2>Complete Menswear & Textile Catalog</h2>
+      <p>Select sizes, custom tailoring options, or fabric meter lengths and order anywhere in India.</p>
+    </div>
+
+    <div class="catalog-controls">
+      <input
+        type="search"
+        id="search-input"
+        class="search-box"
+        placeholder="Search sherwani, safa, indo-western, blazer, suiting, shirting..."
+      />
+      <div class="filter-pills" id="category-filters">
+        <button class="filter-btn active" data-category="All">All Items</button>
+        <button class="filter-btn" data-category="Sherwani">Sherwani</button>
+        <button class="filter-btn" data-category="Safa & Pagdi">Safa & Pagdi</button>
+        <button class="filter-btn" data-category="Indo-Western">Indo-Western</button>
+        <button class="filter-btn" data-category="Suit & Jacket">Suit & Jacket</button>
+        <button class="filter-btn" data-category="Suiting & Shirting">Suiting & Shirting</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+
+  <!-- Live Order & Packing Tracker Section -->
+  <section id="live-packing">
+    <div class="section-head">
+      <h2>Live Order & Packing Status</h2>
+      <p>Customers can enter their Order ID to check real-time stitching, steam pressing, and protective packing progress.</p>
+    </div>
+
+    <div class="tracker-box">
+      <form class="tracker-form" id="tracker-form">
+        <input
+          type="text"
+          id="order-id-input"
+          class="tracker-input"
+          placeholder="Enter Order ID (e.g., SLC-2026-101 or SLC-2026-102)"
+          value="SLC-2026-101"
+        />
+        <button type="submit" class="btn-gold">Check Packing Status</button>
+      </form>
+
+      <div class="sample-chips">
+        <span>Try Sample IDs:</span>
+        <button type="button" class="sample-chip" data-sample="SLC-2026-101">SLC-2026-101 (Packing Now)</button>
+        <button type="button" class="sample-chip" data-sample="SLC-2026-102">SLC-2026-102 (Dispatched)</button>
+      </div>
+
+      <div id="tracker-result"></div>
+    </div>
+  </section>
+
+  <!-- Cart & All-India Checkout Section -->
+  <section id="order-checkout">
+    <div class="section-head">
+      <h2>All-India Online Order & Checkout</h2>
+      <p>Review your selected garments or fabrics and send your order directly to our Jaipur team via WhatsApp.</p>
+    </div>
+
+    <div class="checkout-layout">
+      <div class="panel-card">
+        <h3 style="color:var(--gold-light);font-size:1.05rem;margin-bottom:12px;">Your Order Bag</h3>
+        <div id="cart-items-container"></div>
+        <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--gold-dim);display:flex;justify-content:space-between;align-items:center;">
+          <span style="color:var(--text-muted);">Estimated Total (Pan-India Shipping Included)</span>
+          <strong id="cart-total" style="font-size:1.25rem;color:var(--gold-light);">₹0</strong>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <h3 style="color:var(--gold-light);font-size:1.05rem;margin-bottom:12px;">Customer & Shipping Details (All India)</h3>
+        <form id="checkout-form" class="form-grid">
+          <div class="form-grid two-col">
+            <div class="field-group">
+              <label for="cust-name">Full Name *</label>
+              <input type="text" id="cust-name" required placeholder="Enter customer name" />
+            </div>
+            <div class="field-group">
+              <label for="cust-phone">Mobile / WhatsApp Number *</label>
+              <input type="tel" id="cust-phone" required placeholder="10-digit mobile number" />
+            </div>
+          </div>
+
+          <div class="form-grid two-col">
+            <div class="field-group">
+              <label for="cust-state">State *</label>
+              <input type="text" id="cust-state" required placeholder="e.g., Rajasthan, Maharashtra, Delhi" />
+            </div>
+            <div class="field-group">
+              <label for="cust-pincode">Pincode *</label>
+              <input type="text" id="cust-pincode" required pattern="[0-9]{6}" maxlength="6" placeholder="6-digit pincode" />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="cust-address">Complete Delivery Address *</label>
+            <textarea id="cust-address" rows="2" required placeholder="House/Flat No., Street, Landmark, City"></textarea>
+          </div>
+
+          <div class="field-group">
+            <label for="cust-notes">Tailoring / Safa / Packing Note (Optional)</label>
+            <input type="text" id="cust-notes" placeholder="e.g., Need live packing photo before dispatch" />
+          </div>
+
+          <button type="submit" class="btn-gold" style="width:100%;margin-top:6px;">
+            Place Order via WhatsApp (+91 9509835063)
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership & Jaipur Store Section -->
+  <section id="about-store">
+    <div class="section-head">
+      <h2>Leadership & Jaipur Showroom</h2>
+      <p>Visit us in Jhotwara, Jaipur or reach out directly for bulk wedding orders, safas, and suiting-shirting.</p>
+    </div>
+
+    <div class="info-grid">
+      <div class="leader-card">
+        <div class="leader-role">Owner</div>
+        <div class="leader-name">Amar Sharma</div>
+        <p style="color:var(--text-muted);font-size:0.9rem;">
+          Leading craftsmanship, traditional Safa & Sherwani styling, fabric quality standards, and customer trust at Shree Lakhdatar Collection.
+        </p>
+      </div>
+
+      <div class="leader-card">
+        <div class="leader-role">Co-Founder</div>
+        <div class="leader-name">Yash Bhardwaj</div>
+        <p style="color:var(--text-muted);font-size:0.9rem;">
+          Driving digital storefront operations, All-India order coordination, custom tailoring fulfillment, and live packing updates.
+        </p>
+      </div>
+    </div>
+
+    <div class="panel-card" style="margin-top:18px;">
+      <strong style="color:var(--gold-light);display:block;margin-bottom:6px;">Showroom Address & Contact Numbers</strong>
+      <p style="color:var(--text-light);margin-bottom:10px;">
+        <strong>Shree Lakhdatar Collection - Safa & Sherwani</strong><br />
+        8, Surya Nagar, Nadi Ka Phatak, Jhotwara, Jaipur, Rajasthan
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a href="tel:+919509835063" class="btn-outline">Call: +91 9509835063</a>
+        <a href="tel:+919928300495" class="btn-outline">Call: +91 9928300495</a>
+        <a href="https://wa.me/919928300495" target="_blank" rel="noopener" class="btn-gold">WhatsApp: +91 9928300495</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <svg width="56" height="56" viewBox="0 0 100 100" style="margin:0 auto 8px;display:block;">
+      <use href="#slc-royal-crest" />
+    </svg>
+    <div><strong style="color:var(--gold-light);">Shree Lakhdatar Collection — Safa & Sherwani</strong></div>
+    <div>8, Surya Nagar, Nadi Ka Phatak, Jhotwara, Jaipur • +91 9509835063 / +91 9928300495</div>
+    <div style="margin-top:6px;font-size:0.8rem;">Owner: Amar Sharma | Co-Founder: Yash Bhardwaj</div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile Quick Navigation">
+    <a href="#top" class="mob-tab active"><span class="ico">⌂</span><span>Home</span></a>
+    <a href="#collection" class="mob-tab"><span class="ico">❖</span><span>Collection</span></a>
+    <a href="#live-packing" class="mob-tab"><span class="ico">📦</span><span>Track Pack</span></a>
+    <a href="#order-checkout" class="mob-tab">
+      <span class="ico">🛍</span>
+      <span>Order Bag</span>
+      <span class="mob-badge" id="bottom-cart-count">0</span>
+    </a>
+    <a href="https://wa.me/919509835063" target="_blank" rel="noopener" class="mob-tab"><span class="ico">💬</span><span>WhatsApp</span></a>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const PRODUCTS = [
+      {
+        id: "sh-101",
+        name: "Rajwada Crimson Zardosi Sherwani",
+        category: "Sherwani",
+        price: 14500,
+        unit: "Includes Stole & Churidar",
+        desc: "Rich raw silk sherwani with antique gold zardosi embroidery and royal collar detailing.",
+        gradient: "linear-gradient(135deg, #5b0d19, #1c1229)",
+        options: ["Size 38", "Size 40", "Size 42", "Size 44", "Custom Tailored"]
+      },
+      {
+        id: "sf-201",
+        name: "Hand-Tied Jodhpuri Safa & Kalgi Set",
+        category: "Safa & Pagdi",
+        price: 2200,
+        unit: "Ready-to-Wear & Custom",
+        desc: "Authentic Rajasthan wedding safa with matching patka and decorative brooch for baraat & groom.",
+        gradient: "linear-gradient(135deg, #8b1e24, #b78d1c)",
+        options: ["Maroon Gold", "Royal Rani Pink", "Mustard Zari", "Ivory Gold"]
+      },
+      {
+        id: "iw-301",
+        name: "Velvet Asymmetric Indo-Western",
+        category: "Indo-Western",
+        price: 11800,
+        unit: "Complete Set",
+        desc: "Modern draped silhouette in deep midnight velvet with subtle metallic threadwork.",
+        gradient: "linear-gradient(135deg, #0d1b3e, #241838)",
+        options: ["Size 38", "Size 40", "Size 42", "Size 44"]
+      },
+      {
+        id: "sj-401",
+        name: "Tuxedo & Bandhgala Suit Jacket",
+        category: "Suit & Jacket",
+        price: 8900,
+        unit: "Jacket + Trouser",
+        desc: "Sharp structured tailored jacket ideal for receptions, cocktail nights, and festive events.",
+        gradient: "linear-gradient(135deg, #161c2c, #343c54)",
+        options: ["Size 38", "Size 40", "Size 42", "Custom Tailored"]
+      },
+      {
+        id: "tx-501",
+        name: "Italian Wool Blend Suiting Fabric",
+        category: "Suiting & Shirting",
+        price: 1650,
+        unit: "Per Meter (2.4m recommended)",
+        desc: "Breathable smooth drape suiting textile for custom suits, bandhgalas, and trousers.",
+        gradient: "linear-gradient(135deg, #1b263b, #0d131f)",
+        options: ["2.4 Meters (1 Suit)", "1.3 Meters (Trouser)", "3.5 Meters (3-Piece)", "1 Meter Sample"]
+      },
+      {
+        id: "tx-502",
+        name: "Egyptian Giza Cotton Shirting Fabric",
+        category: "Suiting & Shirting",
+        price: 950,
+        unit: "Per Meter (2.2m recommended)",
+        desc: "Crisp, high-thread-count shirting fabric for formal office wear and wedding kurtas.",
+        gradient: "linear-gradient(135deg, #2b3a4a, #131a24)",
+        options: ["2.2 Meters (1 Shirt)", "4.4 Meters (2 Shirts)", "2.5 Meters (Kurta)"]
+      }
+    ];
+
+    const ORDERS_DB = {
+      "SLC-2026-101": {
+        orderId: "SLC-2026-101",
+        customer: "Rohan Rathore (Jodhpur, Rajasthan)",
+        items: "Rajwada Crimson Zardosi Sherwani + Hand-Tied Jodhpuri Safa",
+        currentStage: 3, // 0-indexed: 3 = Packing in Progress
+        badge: "Packing in Progress — Jaipur",
+        checklist: [
+          { label: "Garment steam-pressed & lint-inspected", done: true },
+          { label: "Moisture-proof breathable garment cover sealed", done: true },
+          { label: "Safa & Kalgi placed in rigid protective box", done: true },
+          { label: "Tamper-evident All-India courier label attached", done: false }
+        ]
+      },
+      "SLC-2026-102": {
+        orderId: "SLC-2026-102",
+        customer: "Vikramaditya Nair (Kochi, Kerala)",
+        items: "Velvet Asymmetric Indo-Western + 2.4m Suiting Fabric",
+        currentStage: 4, // 4 = Dispatched
+        badge: "Packed & Dispatched All-India",
+        checklist: [
+          { label: "Garment steam-pressed & lint-inspected", done: true },
+          { label: "Moisture-proof breathable garment cover sealed", done: true },
+          { label: "Safa / accessories secured in rigid box", done: true },
+          { label: "Tamper-evident All-India courier label attached", done: true }
+        ]
+      }
+    };
+
+    const STAGES = [
+      { title: "Order Confirmed", time: "Verified by SLC Jaipur" },
+      { title: "Tailoring / Cut", time: "Master Karigar Stage" },
+      { title: "Quality & Steam", time: "Finishes & Button Check" },
+      { title: "Packing Now", time: "Boxed & Sealed Live" },
+      { title: "All-India Dispatch", time: "Courier Handover" }
+    ];
+
+    let activeCategory = "All";
+    let searchQuery = "";
+    let cart = [];
+
+    const formatINR = (num) => "₹" + Number(num).toLocaleString("en-IN");
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      setTimeout(() => el.classList.remove("show"), 2400);
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("product-grid");
+      const filtered = PRODUCTS.filter((p) => {
+        const matchesCat = activeCategory === "All" || p.category === activeCategory;
+        const matchesText =
+          p.name.toLowerCase().includes(searchQuery) ||
+          p.category.toLowerCase().includes(searchQuery) ||
+          p.desc.toLowerCase().includes(searchQuery);
+        return matchesCat && matchesText;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<p style="color:var(--text-muted);grid-column:1/-1;">No items found matching your filter.</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map(
+          (item) => `
+        <article class="product-card">
+          <div class="product-thumb" style="background:${item.gradient}">
+            <span class="cat-tag">${item.category}</span>
+            <div class="fabric-motif">${item.name.split(" ").slice(0, 2).join(" ")}</div>
+          </div>
+          <div class="product-body">
+            <div>
+              <h3 class="product-title">${item.name}</h3>
+              <p class="product-desc">${item.desc}</p>
+              <div class="product-meta-row">
+                <span class="price">${formatINR(item.price)}</span>
+                <span class="unit-note">${item.unit}</span>
+              </div>
+              <select class="option-select" id="opt-${item.id}" aria-label="Select option for ${item.name}">
+                ${item.options.map((o) => `<option value="${o}">${o}</option>`).join("")}
+              </select>
+            </div>
+            <button class="add-cart-btn" style="margin-top:12px;" onclick="addToCart('${item.id}')">
+              Add to Order Bag
+            </button>
+          </div>
+        </article>
+      `
+        )
+        .join("");
+    }
+
+    function addToCart(productId) {
+      const product = PRODUCTS.find((p) => p.id === productId);
+      const selectEl = document.getElementById("opt-" + productId);
+      const selectedOption = selectEl ? selectEl.value : product.options[0];
+      const existing = cart.find((c) => c.id === productId && c.option === selectedOption);
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          id: product.id,
+          name: product.name,
+          price: product.price,
+          option: selectedOption,
+          qty: 1
+        });
+      }
+      updateCartUI();
+      showToast(`${product.name} added to bag`);
+    }
+
+    function changeQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalAmount = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      document.getElementById("header-cart-count").textContent = totalCount;
+      document.getElementById("bottom-cart-count").textContent = totalCount;
+      document.getElementById("cart-total").textContent = formatINR(totalAmount);
+
+      const container = document.getElementById("cart-items-container");
+      if (!cart.length) {
+        container.innerHTML = `<p style="color:var(--text-muted);font-size:0.92rem;">Your order bag is empty. Add any Sherwani, Safa, Indo-Western, Jacket, or Fabric above.</p>`;
+        return;
+      }
+
+      container.innerHTML = cart
+        .map(
+          (item, idx) => `
+        <div class="cart-item">
+          <div>
+            <div style="font-weight:700;font-size:0.95rem;color:#fff;">${item.name}</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);">${item.option} • ${formatINR(item.price)} each</div>
+          </div>
+          <div class="qty-controls">
+            <button type="button" class="qty-btn" onclick="changeQty(${idx}, -1)">-</button>
+            <span style="min-width:22px;text-align:center;font-weight:700;">${item.qty}</span>
+            <button type="button" class="qty-btn" onclick="changeQty(${idx}, 1)">+</button>
+          </div>
+        </div>
+      `
+        )
+        .join("");
+    }
+
+    function renderTracker(orderId) {
+      const cleanId = (orderId || "").trim().toUpperCase();
+      const order = ORDERS_DB[cleanId];
+      const out = document.getElementById("tracker-result");
+
+      if (!order) {
+        out.innerHTML = `
+          <div class="order-summary-banner">
+            <div>
+              <strong style="color:var(--gold-light);">Order ID "${cleanId || "N/A"}"</strong>
+              <p style="font-size:0.88rem;color:var(--text-muted);margin-top:4px;">
+                Live status updates for custom/new orders are shared directly by our Jaipur team on WhatsApp (+91 9509835063). Try <strong>SLC-2026-101</strong> or <strong>SLC-2026-102</strong> to preview the packing tracker.
+              </p>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      out.innerHTML = `
+        <div class="order-summary-banner">
+          <div>
+            <strong style="color:#fff;font-size:1rem;">Order ID: ${order.orderId}</strong>
+            <div style="font-size:0.85rem;color:var(--text-muted);">Customer: ${order.customer}</div>
+            <div style="font-size:0.85rem;color:var(--gold-light);margin-top:2px;">Items: ${order.items}</div>
+          </div>
+          <div style="align-self:center;">
+            <span class="status-badge">${order.badge}</span>
+          </div>
+        </div>
+
+        <div class="steps-list">
+          ${STAGES.map((st, idx) => {
+            const cls = idx < order.currentStage ? "done" : idx === order.currentStage ? "active" : "";
+            const icon = idx < order.currentStage ? "✓ " : idx === order.currentStage ? "◉ " : "";
+            return `
+              <div class="step-item ${cls}">
+                <div class="step-num">${icon}Step ${idx + 1}</div>
+                <div class="step-title">${st.title}</div>
+                <div class="step-time">${st.time}</div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+
+        <div class="packing-checklist">
+          <h4>Live Packing Station Checklist (Jaipur Workshop)</h4>
+          <div class="check-grid">
+            ${order.checklist
+              .map(
+                (c) => `
+              <div style="color:${c.done ? "#86efac" : "var(--text-muted)"};">
+                ${c.done ? "☑" : "☐"} ${c.label}
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    // Category filter events
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.category;
+        renderProducts();
+      });
+    });
+
+    // Search input event
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      searchQuery = e.target.value.trim().toLowerCase();
+      renderProducts();
+    });
+
+    // Tracker form & sample buttons
+    document.getElementById("tracker-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      renderTracker(document.getElementById("order-id-input").value);
+    });
+
+    document.querySelectorAll(".sample-chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        const sample = chip.dataset.sample;
+        document.getElementById("order-id-input").value = sample;
+        renderTracker(sample);
+      });
+    });
+
+    // Checkout via WhatsApp
+    document.getElementById("checkout-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!cart.length) {
+        showToast("Please add at least one item to your bag first.");
+        return;
+      }
+
+      const name = document.getElementById("cust-name").value.trim();
+      const phone = document.getElementById("cust-phone").value.trim();
+      const state = document.getElementById("cust-state").value.trim();
+      const pincode = document.getElementById("cust-pincode").value.trim();
+      const address = document.getElementById("cust-address").value.trim();
+      const notes = document.getElementById("cust-notes").value.trim();
+      const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      const itemLines = cart
+        .map((i, idx) => `${idx + 1}. ${i.name} (${i.option}) x${i.qty} = ${formatINR(i.price * i.qty)}`)
+        .join("
+");
+
+      const message =
+        `Namaste Shree Lakhdatar Collection (Safa & Sherwani),
+` +
+        `New All-India Order Request:
+
+` +
+        `Customer: ${name}
+` +
+        `Phone: ${phone}
+` +
+        `Address: ${address}, ${state} - ${pincode}
+
+` +
+        `Items:
+${itemLines}
+
+` +
+        `Total: ${formatINR(total)}
+` +
+        (notes ? `Note: ${notes}
+` : "") +
+        `
+Please share order confirmation & live packing updates.`;
+
+      const waUrl = `https://wa.me/919509835063?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, "_blank", "noopener");
+    });
+
+    // Mobile drawer controls
+    const drawer = document.getElementById("mobile-drawer");
+    const backdrop = document.getElementById("drawer-backdrop");
+    const openDrawer = () => {
+      drawer.classList.add("open");
+      backdrop.classList.add("open");
+    };
+    const closeDrawer = () => {
+      drawer.classList.remove("open");
+      backdrop.classList.remove("open");
+    };
+
+    document.getElementById("open-drawer-btn").addEventListener("click", openDrawer);
+    document.getElementById("close-drawer-btn").addEventListener("click", closeDrawer);
+    backdrop.addEventListener("click", closeDrawer);
+    document.querySelectorAll(".close-on-nav").forEach((link) => {
+      link.addEventListener("click", closeDrawer);
+    });
+
+    // Initial render
+    renderProducts();
+    updateCartUI();
+    renderTracker("SLC-2026-101");
+  </script>
+</body>
+</html>
